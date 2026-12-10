@@ -1,0 +1,31 @@
+# Global News Metadata Index — 29 Topics & 205 Countries/Territories
+
+> A structured, multi-format Global News Metadata Index indexed across 29 global thematic domains and 205 countries and territories. Designed for researchers, data engineers, AI/NLP builders, analysts, and systems thinkers who need clean, noise-filtered international headline metadata with direct original publisher URLs captured at runtime.
+
+Base URL: https://payhip.com/LeTruongVideoToFuture
+
+## Product Overview
+
+- [Global News Metadata Index](https://payhip.com/LeTruongVideoToFuture): Structured multi-format dataset (CSV • JSONL • TXT • README) covering 29 global topics and 205 countries/territories. Metadata-only index with direct original publisher URLs.
+
+## Dataset Contents
+
+- [GlobalNews_Metadata.csv](https://payhip.com/LeTruongVideoToFuture): UTF-8 with BOM (utf-8-sig) tabular dataset ready for Excel, pandas, SQL, and BI dashboards.
+- [GlobalNews_Metadata.jsonl](https://payhip.com/LeTruongVideoToFuture): UTF-8 newline-delimited JSON for streaming pipelines, LLM/NLP ingestion, and data lakes.
+- [GlobalNews_Metadata.txt](https://payhip.com/LeTruongVideoToFuture): Human-readable structured digest with section headers, metadata fields, and ecosystem references.
+- [README.md](https://payhip.com/LeTruongVideoToFuture): Full schema dictionary, methodology notes, 60 practical & societal applications, and legal/copyright documentation.
+
+## Coverage Highlights
+
+- 29 Global Topics (up to 10 items/topic): Politics & Diplomacy; Macroeconomics; World Affairs; Science & Space; Health & Medicine; Technology & AI; Financial Markets; Equities & Stock Markets; Bonds & Fixed Income; Bitcoin & Cryptoassets; Currencies & Forex; Interest Rates & Central Banks; Weather & Climate; Disasters, Epidemics & Conflicts; Architecture, Industrial Design & Spaces; Gastronomy, Agriculture & Food Systems; Handicrafts & Traditional Craftsmanship; Sports, Physical Movement & Fitness; Travel, Human Geography & Exploration; Fashion, Apparel & Personal Aesthetics; Games, Puzzles & Strategy Board Games; Military History & Art of War; Law, Institutions & Public Governance; Startups, Innovation & Business Models; Knowledge Management, Archives & Digital Heritage; Tech Ethics, Privacy & Digital Safety; Urbanism, Infrastructure & Spatial Planning; Energy, Resources & Green Transition; Futures Studies, Long-Term Foresight & Generational Shift.
+- 205 Countries & Territories (up to 5 items/entity): Sovereign states and major territories indexed by ISO-3166 Alpha-2 code (plus XK for Kosovo), with disambiguation filters for geographically ambiguous names.
+- 11 Standardized Fields: record_id, section_type, iso_code, category_or_region, rank_in_section, headline, source, published_date (ISO-8601 YYYY-MM-DD), source_url, ingestion_feed, compiled_at_utc.
+
+## Source & Ecosystem
+
+- [Video To Future Ecosystem](https://traidat7000-dev.github.io/Video-To-Future-Ecosystem-/): Official source page of the product ecosystem.
+- [PayHip Store](https://payhip.com/LeTruongVideoToFuture): Purchase and download page.
+
+## Legal Notice
+
+This is a metadata-only index. No full-text article bodies are scraped or redistributed. All copyrights remain with the original publishers. Nominal fee ($3.50) covers processing and packaging for research and educational use.

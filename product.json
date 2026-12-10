@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Global News Metadata Index — 29 Topics & 205 Countries/Territories (CSV • JSONL • TXT • README)",
+  "description": "A structured, multi-format Global News Metadata Index indexed across 29 global thematic domains and 205 countries and territories. Designed for researchers, data engineers, AI/NLP builders, analysts, and systems thinkers who need clean, noise-filtered international headline metadata with direct original publisher URLs captured at runtime. Includes 4 synchronized files: GlobalNews_Metadata.csv, GlobalNews_Metadata.jsonl, GlobalNews_Metadata.txt, and README.md.",
+  "sku": "GNMI-29T-205C",
+  "brand": {
+    "@type": "Brand",
+    "name": "LeTruong Video To Future"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://payhip.com/LeTruongVideoToFuture",
+    "priceCurrency": "USD",
+    "price": "3.50",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "LeTruong Video To Future",
+      "url": "https://payhip.com/LeTruongVideoToFuture"
+    }
+  },
+  "category": "Digital Dataset / Research Data",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Topics Covered",
+      "value": "29 Global Thematic Domains"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Countries & Territories",
+      "value": "205 (ISO-3166 Alpha-2 + XK)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "File Formats",
+      "value": "CSV, JSONL, TXT, README.md"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Standardized Fields",
+      "value": "11 fields including record_id, section_type, iso_code, category_or_region, rank_in_section, headline, source, published_date, source_url, ingestion_feed, compiled_at_utc"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Content Type",
+      "value": "Metadata-only (no full-text article bodies)"
+    }
+  ],
+  "isRelatedTo": {
+    "@type": "CreativeWork",
+    "name": "Video To Future Ecosystem",
+    "url": "https://traidat7000-dev.github.io/Video-To-Future-Ecosystem-/"
+  },
+  "keywords": [
+    "global news metadata",
+    "news index dataset",
+    "CSV JSONL",
+    "AI NLP training data",
+    "geopolitical risk",
+    "macroeconomic signals",
+    "ISO-3166",
+    "headline metadata",
+    "research dataset"
+  ],
+  "license": "Metadata-only index. Third-party intellectual property remains with original publishers. Permitted for academic research, systems-thinking study, non-commercial trend analysis, and AI/NLP experimentation. Commercial redistribution of third-party full-text articles is not permitted."
+}
